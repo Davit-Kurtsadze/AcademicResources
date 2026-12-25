@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dato\\Desktop\\AcademicResources\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|c:\\users\\dato\\desktop\\academicresources\\controllers\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|solutionrelative:controllers\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|c:\\users\\dato\\desktop\\academicresources\\controllers\\resourcescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|solutionrelative:controllers\\resourcescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|c:\\users\\dato\\desktop\\academicresources\\controllers\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|solutionrelative:controllers\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|c:\\users\\dato\\desktop\\academicresources\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|c:\\users\\dato\\desktop\\academicresources\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|c:\\users\\dato\\desktop\\academicresources\\domain\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|solutionrelative:domain\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|c:\\users\\dato\\desktop\\academicresources\\domain\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|solutionrelative:domain\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|c:\\users\\dato\\desktop\\academicresources\\services\\workflow\\resourceworkflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|solutionrelative:services\\workflow\\resourceworkflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|c:\\users\\dato\\desktop\\academicresources\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E4414B81-A662-2AC8-F52F-35F36F61C0C4}|AcademicResources.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReviewController.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Controllers\\ReviewController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReviewController.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Controllers\\ReviewController.cs",
+              "RelativeToolTip": "Controllers\\ReviewController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:47:23.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResourcesController.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Controllers\\ResourcesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ResourcesController.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Controllers\\ResourcesController.cs",
+              "RelativeToolTip": "Controllers\\ResourcesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:47:22.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LogsController.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Controllers\\LogsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LogsController.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Controllers\\LogsController.cs",
+              "RelativeToolTip": "Controllers\\LogsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:47:21.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:47:20.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:47:19.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Domain\\UserContext.cs",
+              "RelativeDocumentMoniker": "Domain\\UserContext.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Domain\\UserContext.cs",
+              "RelativeToolTip": "Domain\\UserContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:47:15.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Domain\\Enums\\Enums.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\Enums.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Domain\\Enums\\Enums.cs",
+              "RelativeToolTip": "Domain\\Enums\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:47:06.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\AcademicResources\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\AcademicResources\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T15:45:02.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResourceWorkflow.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Services\\Workflow\\ResourceWorkflow.cs",
+              "RelativeDocumentMoniker": "Services\\Workflow\\ResourceWorkflow.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\AcademicResources\\Services\\Workflow\\ResourceWorkflow.cs",
+              "RelativeToolTip": "Services\\Workflow\\ResourceWorkflow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:27:49.718Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

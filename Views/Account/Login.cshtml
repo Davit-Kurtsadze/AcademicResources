@@ -1,0 +1,25 @@
+@model LoginViewModel
+@{ ViewData["Title"] = "შესვლა"; }
+<div class="row justify-content-center">
+  <div class="col-md-5">
+    <div class="card shadow-sm"><div class="card-body">
+      <h3 class="mb-3">სისტემაში შესვლა</h3>
+      <form asp-action="Login" method="post">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+        <div class="mb-3"><label asp-for="Email" class="form-label"></label><input asp-for="Email" class="form-control" /><span asp-validation-for="Email" class="text-danger"></span></div>
+        <div class="mb-3"><label asp-for="Password" class="form-label"></label><input asp-for="Password" class="form-control" /><span asp-validation-for="Password" class="text-danger"></span></div>
+        <button class="btn btn-primary w-100">შესვლა</button>
+      </form>
+    </div></div>
+    <div class="card mt-3"><div class="card-body small">
+      <strong>დემო მომხმარებლები:</strong>
+      <table class="table table-sm mb-0 mt-2">
+        <tr><td>ადმინისტრატორი</td><td>admin@uni.ge</td><td>Admin123!</td></tr>
+        <tr><td>ლექტორი</td><td>lecturer@uni.ge</td><td>Lecturer123!</td></tr>
+        <tr><td>ლექტორი 2</td><td>lecturer2@uni.ge</td><td>Lecturer123!</td></tr>
+        <tr><td>სტუდენტი</td><td>student@uni.ge</td><td>Student123!</td></tr>
+      </table>
+    </div></div>
+  </div>
+</div>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

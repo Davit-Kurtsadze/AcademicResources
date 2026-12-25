@@ -1,0 +1,20 @@
+@model ResourceFormViewModel
+@{ ViewData["Title"] = Model.Id is null ? "ახალი რესურსი" : "რედაქტირება"; }
+<h2>@ViewData["Title"]</h2>
+@if (Model.Id is null) { <p class="text-muted">რესურსი შეიქმნება <span class="badge bg-secondary">Draft</span> სტატუსით. დასამტკიცებლად გაგზავნა შემდეგ ეტაპზეა.</p> }
+<form method="post" enctype="multipart/form-data" asp-action="@(Model.Id is null ? "Create" : "Edit")" asp-route-id="@Model.Id">
+  <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+  <div class="mb-3"><label asp-for="Title" class="form-label"></label><input asp-for="Title" class="form-control" /><span asp-validation-for="Title" class="text-danger"></span></div>
+  <div class="mb-3"><label asp-for="Description" class="form-label"></label><textarea asp-for="Description" rows="4" class="form-control"></textarea><span asp-validation-for="Description" class="text-danger"></span></div>
+  <div class="row">
+    <div class="col-md-6 mb-3"><label asp-for="Type" class="form-label"></label>
+      <select asp-for="Type" class="form-select">@foreach (var t in Enum.GetValues<ResourceType>()) { <option value="@t" selected="@(Model.Type == t)">@t.ToGeorgian()</option> }</select></div>
+    <div class="col-md-6 mb-3"><label asp-for="AccessLevel" class="form-label"></label>
+      <select asp-for="AccessLevel" class="form-select">@foreach (var a in Enum.GetValues<AccessLevel>()) { <option value="@a" selected="@(Model.AccessLevel == a)">@a.ToGeorgian()</option> }</select></div>
+  </div>
+  <div class="mb-3"><label asp-for="File" class="form-label"></label><input asp-for="File" type="file" class="form-control" />
+    @if (Model.CurrentFileName != null) { <div class="form-text">მიმდინარე ფაილი: @Model.CurrentFileName (ახალი ფაილის არჩევა ჩაანაცვლებს)</div> }</div>
+  <button class="btn btn-primary">შენახვა</button>
+  <a class="btn btn-link" asp-action="Index">გაუქმება</a>
+</form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

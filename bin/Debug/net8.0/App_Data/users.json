@@ -1,0 +1,30 @@
+[
+  {
+    "Email": "admin@uni.ge",
+    "FullName": "\u10DC\u10D8\u10DC\u10DD \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "PasswordHash": "100000.Hw1Fdq\u002BfMpUt635kUmScbg==.YMGEAaAMxQG510q9AZQIrpLeDPMiyY\u002BotfJO1JtMsy0=",
+    "Role": "Administrator",
+    "Id": 1
+  },
+  {
+    "Email": "lecturer@uni.ge",
+    "FullName": "\u10D2\u10D8\u10DD\u10E0\u10D2\u10D8 \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "PasswordHash": "100000.wuc6aAM21wUTqCh4AZBQtg==.8tjaC8/6caZlr7KpeK/dkMVebcntzNOsMgWsmcA3rew=",
+    "Role": "Lecturer",
+    "Id": 2
+  },
+  {
+    "Email": "lecturer2@uni.ge",
+    "FullName": "\u10DB\u10D0\u10E0\u10D8\u10D0\u10DB \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "PasswordHash": "100000.8JpXLd123ZszM5uLI2BFDw==.mEWhRf5keXNqRbMF2sE1Cfo4hTVR/1Bbp/4\u002BP\u002B70TjA=",
+    "Role": "Lecturer",
+    "Id": 3
+  },
+  {
+    "Email": "student@uni.ge",
+    "FullName": "\u10DA\u10E3\u10D9\u10D0 \u10E1\u10E2\u10E3\u10D3\u10D4\u10DC\u10E2\u10D8",
+    "PasswordHash": "100000.QUkhpnWd\u002BivDsQ6p0AeUCA==.89vYAltU5GXmH8SRYnDFIfckpH7dMD4c3bkp2Zl/XNs=",
+    "Role": "Student",
+    "Id": 4
+  }
+]

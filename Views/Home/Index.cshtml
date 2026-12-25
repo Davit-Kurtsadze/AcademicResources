@@ -1,0 +1,26 @@
+@using System.Security.Claims
+@{
+    ViewData["Title"] = "მთავარი";
+    var role = Enum.Parse<UserRole>(User.FindFirstValue(ClaimTypes.Role)!);
+    var counts = (Dictionary<ResourceStatus, int>)ViewBag.Counts;
+}
+<h2>გამარჯობა, @User.Identity!.Name</h2>
+<p class="text-muted">თქვენი როლი: <strong>@role.ToGeorgian()</strong></p>
+<p>
+@switch (role)
+{
+    case UserRole.Lecturer: <text>ატვირთეთ რესურსი (Draft), გაგზავნეთ დასამტკიცებლად და თვალი ადევნეთ სტატუსს.</text> break;
+    case UserRole.Administrator: <text>გადაამოწმეთ განსახილველი რესურსები: დაამტკიცეთ ან დააბრუნეთ კომენტარით. ყველა ქმედება ჩანს ლოგებში.</text> break;
+    default: <text>აქ ხელმისაწვდომია მხოლოდ დამტკიცებული სასწავლო რესურსები.</text> break;
+}
+</p>
+<div class="row g-3 mt-1">
+  <div class="col-6 col-md-3"><div class="card text-center"><div class="card-body"><div class="display-6">@ViewBag.Total</div><div class="text-muted">სულ</div></div></div></div>
+  @if (role != UserRole.Student)
+  {
+    foreach (var s in Enum.GetValues<ResourceStatus>())
+    {
+      <div class="col-6 col-md-3"><a class="text-decoration-none" asp-controller="Resources" asp-action="Index" asp-route-status="@s"><div class="card text-center"><div class="card-body"><div class="display-6">@(counts.GetValueOrDefault(s))</div><span class="badge @s.BadgeClass()">@s.ToGeorgian()</span></div></div></a></div>
+    }
+  }
+</div>

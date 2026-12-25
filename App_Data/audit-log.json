@@ -1,0 +1,312 @@
+[
+  {
+    "Timestamp": "2026-12-19T19:16:10.5665999+04:00",
+    "UserId": 1,
+    "UserName": "\u10DC\u10D8\u10DC\u10DD \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "Action": "LoginSuccess",
+    "ResourceId": null,
+    "Details": "\u10E8\u10D4\u10E1\u10D5\u10DA\u10D0 \u10E0\u10DD\u10DA\u10D8\u10D7: \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "IpAddress": "::1",
+    "Id": 1
+  },
+  {
+    "Timestamp": "2026-12-19T19:16:43.2268694+04:00",
+    "UserId": 1,
+    "UserName": "\u10DC\u10D8\u10DC\u10DD \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "Action": "Logout",
+    "ResourceId": null,
+    "Details": "\u10D2\u10D0\u10E1\u10D5\u10DA\u10D0 \u10E1\u10D8\u10E1\u10E2\u10D4\u10DB\u10D8\u10D3\u10D0\u10DC",
+    "IpAddress": "::1",
+    "Id": 2
+  },
+  {
+    "Timestamp": "2026-12-19T19:16:55.7655172+04:00",
+    "UserId": 2,
+    "UserName": "\u10D2\u10D8\u10DD\u10E0\u10D2\u10D8 \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "Action": "LoginSuccess",
+    "ResourceId": null,
+    "Details": "\u10E8\u10D4\u10E1\u10D5\u10DA\u10D0 \u10E0\u10DD\u10DA\u10D8\u10D7: \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "IpAddress": "::1",
+    "Id": 3
+  },
+  {
+    "Timestamp": "2026-12-19T19:21:27.7656391+04:00",
+    "UserId": 2,
+    "UserName": "\u10D2\u10D8\u10DD\u10E0\u10D2\u10D8 \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "Action": "ResourceCreated",
+    "ResourceId": 1,
+    "Details": "\u10E8\u10D4\u10D8\u10E5\u10DB\u10DC\u10D0 \u201E\u10DE\u10E0\u10DD\u10D2\u10E0\u10D0\u10DB\u10D8\u10E0\u10D4\u10D1\u10D8\u10E1 \u10D9\u10E3\u10E0\u10E1\u10D8\u201C (\u10DB\u10D0\u10E1\u10D0\u10DA\u10D0), \u10E1\u10E2\u10D0\u10E2\u10E3\u10E1\u10D8: Draft",
+    "IpAddress": "::1",
+    "Id": 4
+  },
+  {
+    "Timestamp": "2026-12-19T19:21:27.8887321+04:00",
+    "UserId": 2,
+    "UserName": "\u10D2\u10D8\u10DD\u10E0\u10D2\u10D8 \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "Action": "ResourceViewed",
+    "ResourceId": 1,
+    "Details": "\u10DC\u10D0\u10EE\u10D5\u10D0: \u201E\u10DE\u10E0\u10DD\u10D2\u10E0\u10D0\u10DB\u10D8\u10E0\u10D4\u10D1\u10D8\u10E1 \u10D9\u10E3\u10E0\u10E1\u10D8\u201C",
+    "IpAddress": "::1",
+    "Id": 5
+  },
+  {
+    "Timestamp": "2026-12-19T19:22:33.336175+04:00",
+    "UserId": 2,
+    "UserName": "\u10D2\u10D8\u10DD\u10E0\u10D2\u10D8 \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "Action": "ResourceViewed",
+    "ResourceId": 1,
+    "Details": "\u10DC\u10D0\u10EE\u10D5\u10D0: \u201E\u10DE\u10E0\u10DD\u10D2\u10E0\u10D0\u10DB\u10D8\u10E0\u10D4\u10D1\u10D8\u10E1 \u10D9\u10E3\u10E0\u10E1\u10D8\u201C",
+    "IpAddress": "::1",
+    "Id": 6
+  },
+  {
+    "Timestamp": "2026-12-19T19:22:35.1605517+04:00",
+    "UserId": 2,
+    "UserName": "\u10D2\u10D8\u10DD\u10E0\u10D2\u10D8 \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "Action": "Logout",
+    "ResourceId": null,
+    "Details": "\u10D2\u10D0\u10E1\u10D5\u10DA\u10D0 \u10E1\u10D8\u10E1\u10E2\u10D4\u10DB\u10D8\u10D3\u10D0\u10DC",
+    "IpAddress": "::1",
+    "Id": 7
+  },
+  {
+    "Timestamp": "2026-12-19T19:22:47.6527043+04:00",
+    "UserId": null,
+    "UserName": "student@uni.ge",
+    "Action": "LoginFailed",
+    "ResourceId": null,
+    "Details": "\u10EC\u10D0\u10E0\u10E3\u10DB\u10D0\u10E2\u10D4\u10D1\u10D4\u10DA\u10D8 \u10E8\u10D4\u10E1\u10D5\u10DA\u10D0: student@uni.ge",
+    "IpAddress": "::1",
+    "Id": 8
+  },
+  {
+    "Timestamp": "2026-12-19T19:22:55.1950133+04:00",
+    "UserId": 4,
+    "UserName": "\u10DA\u10E3\u10D9\u10D0 \u10E1\u10E2\u10E3\u10D3\u10D4\u10DC\u10E2\u10D8",
+    "Action": "LoginSuccess",
+    "ResourceId": null,
+    "Details": "\u10E8\u10D4\u10E1\u10D5\u10DA\u10D0 \u10E0\u10DD\u10DA\u10D8\u10D7: \u10E1\u10E2\u10E3\u10D3\u10D4\u10DC\u10E2\u10D8",
+    "IpAddress": "::1",
+    "Id": 9
+  },
+  {
+    "Timestamp": "2026-12-19T19:23:07.8484918+04:00",
+    "UserId": 4,
+    "UserName": "\u10DA\u10E3\u10D9\u10D0 \u10E1\u10E2\u10E3\u10D3\u10D4\u10DC\u10E2\u10D8",
+    "Action": "Logout",
+    "ResourceId": null,
+    "Details": "\u10D2\u10D0\u10E1\u10D5\u10DA\u10D0 \u10E1\u10D8\u10E1\u10E2\u10D4\u10DB\u10D8\u10D3\u10D0\u10DC",
+    "IpAddress": "::1",
+    "Id": 10
+  },
+  {
+    "Timestamp": "2026-12-19T19:23:22.5587799+04:00",
+    "UserId": 3,
+    "UserName": "\u10DB\u10D0\u10E0\u10D8\u10D0\u10DB \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "Action": "LoginSuccess",
+    "ResourceId": null,
+    "Details": "\u10E8\u10D4\u10E1\u10D5\u10DA\u10D0 \u10E0\u10DD\u10DA\u10D8\u10D7: \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "IpAddress": "::1",
+    "Id": 11
+  },
+  {
+    "Timestamp": "2026-12-19T19:23:55.138145+04:00",
+    "UserId": 3,
+    "UserName": "\u10DB\u10D0\u10E0\u10D8\u10D0\u10DB \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "Action": "Logout",
+    "ResourceId": null,
+    "Details": "\u10D2\u10D0\u10E1\u10D5\u10DA\u10D0 \u10E1\u10D8\u10E1\u10E2\u10D4\u10DB\u10D8\u10D3\u10D0\u10DC",
+    "IpAddress": "::1",
+    "Id": 12
+  },
+  {
+    "Timestamp": "2026-12-19T19:24:05.1618787+04:00",
+    "UserId": 1,
+    "UserName": "\u10DC\u10D8\u10DC\u10DD \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "Action": "LoginSuccess",
+    "ResourceId": null,
+    "Details": "\u10E8\u10D4\u10E1\u10D5\u10DA\u10D0 \u10E0\u10DD\u10DA\u10D8\u10D7: \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "IpAddress": "::1",
+    "Id": 13
+  },
+  {
+    "Timestamp": "2026-12-19T19:24:46.5413264+04:00",
+    "UserId": 1,
+    "UserName": "\u10DC\u10D8\u10DC\u10DD \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "Action": "ResourceViewed",
+    "ResourceId": 1,
+    "Details": "\u10DC\u10D0\u10EE\u10D5\u10D0: \u201E\u10DE\u10E0\u10DD\u10D2\u10E0\u10D0\u10DB\u10D8\u10E0\u10D4\u10D1\u10D8\u10E1 \u10D9\u10E3\u10E0\u10E1\u10D8\u201C",
+    "IpAddress": "::1",
+    "Id": 14
+  },
+  {
+    "Timestamp": "2026-12-19T19:36:59.9038352+04:00",
+    "UserId": null,
+    "UserName": "lecturer@uni.ge",
+    "Action": "LoginFailed",
+    "ResourceId": null,
+    "Details": "\u10EC\u10D0\u10E0\u10E3\u10DB\u10D0\u10E2\u10D4\u10D1\u10D4\u10DA\u10D8 \u10E8\u10D4\u10E1\u10D5\u10DA\u10D0: lecturer@uni.ge",
+    "IpAddress": "::1",
+    "Id": 15
+  },
+  {
+    "Timestamp": "2026-12-19T19:37:08.4036187+04:00",
+    "UserId": 2,
+    "UserName": "\u10D2\u10D8\u10DD\u10E0\u10D2\u10D8 \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "Action": "LoginSuccess",
+    "ResourceId": null,
+    "Details": "\u10E8\u10D4\u10E1\u10D5\u10DA\u10D0 \u10E0\u10DD\u10DA\u10D8\u10D7: \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "IpAddress": "::1",
+    "Id": 16
+  },
+  {
+    "Timestamp": "2026-12-19T19:37:15.697793+04:00",
+    "UserId": 2,
+    "UserName": "\u10D2\u10D8\u10DD\u10E0\u10D2\u10D8 \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "Action": "ResourceViewed",
+    "ResourceId": 1,
+    "Details": "\u10DC\u10D0\u10EE\u10D5\u10D0: \u201E\u10DE\u10E0\u10DD\u10D2\u10E0\u10D0\u10DB\u10D8\u10E0\u10D4\u10D1\u10D8\u10E1 \u10D9\u10E3\u10E0\u10E1\u10D8\u201C",
+    "IpAddress": "::1",
+    "Id": 17
+  },
+  {
+    "Timestamp": "2026-12-19T19:37:19.1683779+04:00",
+    "UserId": 2,
+    "UserName": "\u10D2\u10D8\u10DD\u10E0\u10D2\u10D8 \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "Action": "StatusChanged",
+    "ResourceId": 1,
+    "Details": "Draft \u2192 PendingReview",
+    "IpAddress": "::1",
+    "Id": 18
+  },
+  {
+    "Timestamp": "2026-12-19T19:37:19.3019591+04:00",
+    "UserId": 2,
+    "UserName": "\u10D2\u10D8\u10DD\u10E0\u10D2\u10D8 \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "Action": "ResourceViewed",
+    "ResourceId": 1,
+    "Details": "\u10DC\u10D0\u10EE\u10D5\u10D0: \u201E\u10DE\u10E0\u10DD\u10D2\u10E0\u10D0\u10DB\u10D8\u10E0\u10D4\u10D1\u10D8\u10E1 \u10D9\u10E3\u10E0\u10E1\u10D8\u201C",
+    "IpAddress": "::1",
+    "Id": 19
+  },
+  {
+    "Timestamp": "2026-12-19T19:37:25.0476116+04:00",
+    "UserId": 2,
+    "UserName": "\u10D2\u10D8\u10DD\u10E0\u10D2\u10D8 \u10DA\u10D4\u10E5\u10E2\u10DD\u10E0\u10D8",
+    "Action": "Logout",
+    "ResourceId": null,
+    "Details": "\u10D2\u10D0\u10E1\u10D5\u10DA\u10D0 \u10E1\u10D8\u10E1\u10E2\u10D4\u10DB\u10D8\u10D3\u10D0\u10DC",
+    "IpAddress": "::1",
+    "Id": 20
+  },
+  {
+    "Timestamp": "2026-12-19T19:37:51.197824+04:00",
+    "UserId": 1,
+    "UserName": "\u10DC\u10D8\u10DC\u10DD \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "Action": "LoginSuccess",
+    "ResourceId": null,
+    "Details": "\u10E8\u10D4\u10E1\u10D5\u10DA\u10D0 \u10E0\u10DD\u10DA\u10D8\u10D7: \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "IpAddress": "::1",
+    "Id": 21
+  },
+  {
+    "Timestamp": "2026-12-19T19:37:58.4077076+04:00",
+    "UserId": 1,
+    "UserName": "\u10DC\u10D8\u10DC\u10DD \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "Action": "ResourceViewed",
+    "ResourceId": 1,
+    "Details": "\u10DC\u10D0\u10EE\u10D5\u10D0: \u201E\u10DE\u10E0\u10DD\u10D2\u10E0\u10D0\u10DB\u10D8\u10E0\u10D4\u10D1\u10D8\u10E1 \u10D9\u10E3\u10E0\u10E1\u10D8\u201C",
+    "IpAddress": "::1",
+    "Id": 22
+  },
+  {
+    "Timestamp": "2026-12-19T19:38:09.2260439+04:00",
+    "UserId": 1,
+    "UserName": "\u10DC\u10D8\u10DC\u10DD \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "Action": "StatusChanged",
+    "ResourceId": 1,
+    "Details": "PendingReview \u2192 Approved",
+    "IpAddress": "::1",
+    "Id": 23
+  },
+  {
+    "Timestamp": "2026-12-19T19:38:09.2984314+04:00",
+    "UserId": 1,
+    "UserName": "\u10DC\u10D8\u10DC\u10DD \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "Action": "ResourceViewed",
+    "ResourceId": 1,
+    "Details": "\u10DC\u10D0\u10EE\u10D5\u10D0: \u201E\u10DE\u10E0\u10DD\u10D2\u10E0\u10D0\u10DB\u10D8\u10E0\u10D4\u10D1\u10D8\u10E1 \u10D9\u10E3\u10E0\u10E1\u10D8\u201C",
+    "IpAddress": "::1",
+    "Id": 24
+  },
+  {
+    "Timestamp": "2026-12-19T19:38:14.9271477+04:00",
+    "UserId": 1,
+    "UserName": "\u10DC\u10D8\u10DC\u10DD \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "Action": "ResourceViewed",
+    "ResourceId": 1,
+    "Details": "\u10DC\u10D0\u10EE\u10D5\u10D0: \u201E\u10DE\u10E0\u10DD\u10D2\u10E0\u10D0\u10DB\u10D8\u10E0\u10D4\u10D1\u10D8\u10E1 \u10D9\u10E3\u10E0\u10E1\u10D8\u201C",
+    "IpAddress": "::1",
+    "Id": 25
+  },
+  {
+    "Timestamp": "2026-12-19T19:38:17.1721263+04:00",
+    "UserId": 1,
+    "UserName": "\u10DC\u10D8\u10DC\u10DD \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "Action": "Logout",
+    "ResourceId": null,
+    "Details": "\u10D2\u10D0\u10E1\u10D5\u10DA\u10D0 \u10E1\u10D8\u10E1\u10E2\u10D4\u10DB\u10D8\u10D3\u10D0\u10DC",
+    "IpAddress": "::1",
+    "Id": 26
+  },
+  {
+    "Timestamp": "2026-12-19T19:38:27.248797+04:00",
+    "UserId": 4,
+    "UserName": "\u10DA\u10E3\u10D9\u10D0 \u10E1\u10E2\u10E3\u10D3\u10D4\u10DC\u10E2\u10D8",
+    "Action": "LoginSuccess",
+    "ResourceId": null,
+    "Details": "\u10E8\u10D4\u10E1\u10D5\u10DA\u10D0 \u10E0\u10DD\u10DA\u10D8\u10D7: \u10E1\u10E2\u10E3\u10D3\u10D4\u10DC\u10E2\u10D8",
+    "IpAddress": "::1",
+    "Id": 27
+  },
+  {
+    "Timestamp": "2026-12-19T19:38:32.2362428+04:00",
+    "UserId": 4,
+    "UserName": "\u10DA\u10E3\u10D9\u10D0 \u10E1\u10E2\u10E3\u10D3\u10D4\u10DC\u10E2\u10D8",
+    "Action": "ResourceViewed",
+    "ResourceId": 1,
+    "Details": "\u10DC\u10D0\u10EE\u10D5\u10D0: \u201E\u10DE\u10E0\u10DD\u10D2\u10E0\u10D0\u10DB\u10D8\u10E0\u10D4\u10D1\u10D8\u10E1 \u10D9\u10E3\u10E0\u10E1\u10D8\u201C",
+    "IpAddress": "::1",
+    "Id": 28
+  },
+  {
+    "Timestamp": "2026-12-19T19:41:09.5765852+04:00",
+    "UserId": null,
+    "UserName": "admin@uni.ge",
+    "Action": "LoginFailed",
+    "ResourceId": null,
+    "Details": "\u10EC\u10D0\u10E0\u10E3\u10DB\u10D0\u10E2\u10D4\u10D1\u10D4\u10DA\u10D8 \u10E8\u10D4\u10E1\u10D5\u10DA\u10D0: admin@uni.ge",
+    "IpAddress": "::1",
+    "Id": 29
+  },
+  {
+    "Timestamp": "2026-12-19T19:41:21.9085431+04:00",
+    "UserId": 1,
+    "UserName": "\u10DC\u10D8\u10DC\u10DD \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "Action": "LoginSuccess",
+    "ResourceId": null,
+    "Details": "\u10E8\u10D4\u10E1\u10D5\u10DA\u10D0 \u10E0\u10DD\u10DA\u10D8\u10D7: \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "IpAddress": "::1",
+    "Id": 30
+  },
+  {
+    "Timestamp": "2026-12-19T19:42:25.6692381+04:00",
+    "UserId": 1,
+    "UserName": "\u10DC\u10D8\u10DC\u10DD \u10D0\u10D3\u10DB\u10D8\u10DC\u10D8\u10E1\u10E2\u10E0\u10D0\u10E2\u10DD\u10E0\u10D8",
+    "Action": "ResourceViewed",
+    "ResourceId": 1,
+    "Details": "\u10DC\u10D0\u10EE\u10D5\u10D0: \u201E\u10DE\u10E0\u10DD\u10D2\u10E0\u10D0\u10DB\u10D8\u10E0\u10D4\u10D1\u10D8\u10E1 \u10D9\u10E3\u10E0\u10E1\u10D8\u201C",
+    "IpAddress": "::1",
+    "Id": 31
+  }
+]

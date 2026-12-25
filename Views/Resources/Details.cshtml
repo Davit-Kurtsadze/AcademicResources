@@ -1,0 +1,56 @@
+@model ResourceDetailsViewModel
+@{ var r = Model.Resource; ViewData["Title"] = r.Title; }
+<div class="d-flex justify-content-between align-items-start">
+  <div><h2>@r.Title</h2>
+    <span class="badge @r.Status.BadgeClass() fs-6">@r.Status.ToGeorgian()</span>
+    <span class="text-muted ms-2">@r.Type.ToGeorgian() · @r.AccessLevel.ToGeorgian()</span></div>
+  <a class="btn btn-outline-secondary" asp-action="Index">← სიაში</a>
+</div>
+<hr />
+<div class="row">
+  <div class="col-md-8">
+    <p style="white-space:pre-wrap">@r.Description</p>
+    <dl class="row small">
+      <dt class="col-sm-3">ავტორი</dt><dd class="col-sm-9">@r.OwnerName</dd>
+      <dt class="col-sm-3">შეიქმნა</dt><dd class="col-sm-9">@r.CreatedAt.ToString("dd.MM.yyyy HH:mm")</dd>
+      <dt class="col-sm-3">განახლდა</dt><dd class="col-sm-9">@r.UpdatedAt.ToString("dd.MM.yyyy HH:mm")</dd>
+      @if (r.PublishedAt != null) { <dt class="col-sm-3">გამოქვეყნდა</dt><dd class="col-sm-9">@r.PublishedAt.Value.ToString("dd.MM.yyyy HH:mm")</dd> }
+      <dt class="col-sm-3">ფაილი</dt><dd class="col-sm-9">@if (r.HasFile) { <a asp-action="Download" asp-route-id="@r.Id">@r.OriginalFileName</a> } else { <span class="text-muted">მიმაგრებული არ არის</span> }</dd>
+    </dl>
+    @if (!string.IsNullOrEmpty(r.ReviewComment))
+    {
+      <div class="alert @(r.Status == ResourceStatus.Returned ? "alert-warning" : "alert-secondary")"><strong>ადმინისტრატორის კომენტარი:</strong> @r.ReviewComment</div>
+    }
+  </div>
+  <div class="col-md-4">
+    <div class="card"><div class="card-body">
+      <h6>მოქმედებები</h6>
+      @if (Model.CanEdit) { <a class="btn btn-outline-primary w-100 mb-2" asp-action="Edit" asp-route-id="@r.Id">რედაქტირება</a> }
+      @foreach (var t in Model.Transitions)
+      {
+        <form asp-action="ChangeStatus" asp-route-id="@r.Id" method="post" class="mb-2">
+          <input type="hidden" name="newStatus" value="@t.To" />
+                        @if (t.CommentRequired)
+                        {
+                            <textarea name="comment" class="form-control mb-1" rows="2" placeholder="კომენტარი (არასავალდებულო)"></textarea>
+                        }
+                        else if (t.To == ResourceStatus.Approved && t.From == ResourceStatus.PendingReview) { <input name="comment" class="form-control mb-1" placeholder="კომენტარი (არასავალდებულო)" /> }
+          <button class="btn @t.CssClass w-100">@t.Label</button>
+        </form>
+      }
+      @if (Model.CanDelete)
+      {
+        <form asp-action="Delete" asp-route-id="@r.Id" method="post" onsubmit="return confirm('წაიშალოს რესურსი?');"><button class="btn btn-outline-danger w-100">წაშლა</button></form>
+      }
+      @if (!Model.CanEdit && !Model.Transitions.Any() && !Model.CanDelete) { <span class="text-muted small">ხელმისაწვდომი მოქმედებები არ არის.</span> }
+    </div></div>
+  </div>
+</div>
+@if (Model.History.Any())
+{
+  <h5 class="mt-4">ცვლილებების ისტორია</h5>
+  <table class="table table-sm">
+    <thead><tr><th>დრო</th><th>მომხმარებელი</th><th>მოქმედება</th><th>დეტალები</th></tr></thead>
+    <tbody>@foreach (var h in Model.History) { <tr><td>@h.Timestamp.ToString("dd.MM.yyyy HH:mm:ss")</td><td>@h.UserName</td><td>@h.Action.ToGeorgian()</td><td>@h.Details</td></tr> }</tbody>
+  </table>
+}

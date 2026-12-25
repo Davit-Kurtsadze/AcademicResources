@@ -1,0 +1,14 @@
+@model IReadOnlyList<AuditLog>
+@{ ViewData["Title"] = "აუდიტის ლოგი"; }
+<h2>აუდიტის ლოგი</h2>
+<form method="get" class="row g-2 mb-3">
+  <div class="col-md-4"><select name="action" class="form-select"><option value="">ყველა მოქმედება</option>
+    @foreach (var a in Enum.GetValues<AuditAction>()) { <option value="@a" selected="@((AuditAction?)ViewBag.Action == a)">@a.ToGeorgian()</option> }</select></div>
+  <div class="col-md-3"><input name="resourceId" type="number" value="@ViewBag.ResourceId" class="form-control" placeholder="რესურსის ID" /></div>
+  <div class="col-md-2"><button class="btn btn-outline-secondary w-100">ფილტრი</button></div>
+</form>
+<table class="table table-sm table-striped">
+  <thead><tr><th>დრო</th><th>მომხმარებელი</th><th>მოქმედება</th><th>რესურსი</th><th>დეტალები</th><th>IP</th></tr></thead>
+  <tbody>@foreach (var l in Model) { <tr><td class="text-nowrap">@l.Timestamp.ToString("dd.MM.yyyy HH:mm:ss")</td><td>@l.UserName</td><td>@l.Action.ToGeorgian()</td><td>@(l.ResourceId?.ToString() ?? "-")</td><td>@l.Details</td><td>@l.IpAddress</td></tr> }</tbody>
+</table>
+@if (!Model.Any()) { <div class="text-muted">ჩანაწერები არ მოიძებნა.</div> }

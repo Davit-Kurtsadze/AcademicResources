@@ -1,0 +1,51 @@
+@using System.Security.Claims
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - აკადემიური რესურსების მართვა</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <nav class="navbar navbar-expand-md navbar-dark bg-primary mb-4">
+        <div class="container">
+            <a class="navbar-brand" asp-controller="Home" asp-action="Index">📚 აკადემიური რესურსები</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="nav">
+                @if (User.Identity?.IsAuthenticated == true)
+                {
+                    var role = User.FindFirstValue(ClaimTypes.Role)!;
+                    var roleText = Enum.Parse<UserRole>(role).ToGeorgian();
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item"><a class="nav-link" asp-controller="Resources" asp-action="Index">რესურსები</a></li>
+                        @if (role == nameof(UserRole.Lecturer))
+                        {
+                            <li class="nav-item"><a class="nav-link" asp-controller="Resources" asp-action="Create">+ ატვირთვა</a></li>
+                        }
+                        @if (role == nameof(UserRole.Administrator))
+                        {
+                            <li class="nav-item"><a class="nav-link" asp-controller="Review" asp-action="Index">განსახილველი</a></li>
+                            <li class="nav-item"><a class="nav-link" asp-controller="Logs" asp-action="Index">ლოგები</a></li>
+                        }
+                    </ul>
+                    <form asp-controller="Account" asp-action="Logout" method="post" class="d-flex align-items-center gap-2">
+                        <span class="navbar-text text-white">@User.Identity!.Name (@roleText)</span>
+                        <button class="btn btn-sm btn-light">გასვლა</button>
+                    </form>
+                }
+            </div>
+        </div>
+    </nav>
+    <div class="container">
+        @if (TempData["Success"] is string ok) { <div class="alert alert-success">@ok</div> }
+        @if (TempData["Error"] is string err) { <div class="alert alert-danger">@err</div> }
+        <main role="main" class="pb-4">@RenderBody()</main>
+    </div>
+    <footer class="border-top text-muted py-3 mt-4"><div class="container small">აკადემიური რესურსების მართვის სისტემა · ASP.NET Core MVC</div></footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

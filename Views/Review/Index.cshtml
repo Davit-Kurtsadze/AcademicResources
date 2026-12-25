@@ -1,0 +1,11 @@
+@model IReadOnlyList<Resource>
+@{ ViewData["Title"] = "განსახილველი რესურსები"; }
+<h2>განსახილველი რესურსები <span class="badge bg-info text-dark">@Model.Count</span></h2>
+@if (!Model.Any()) { <div class="alert alert-success">განსახილველი რესურსი არ არის.</div> }
+else
+{
+  <table class="table table-hover align-middle">
+    <thead><tr><th>სათაური</th><th>ავტორი</th><th>ტიპი</th><th>გაგზავნის დრო</th><th></th></tr></thead>
+    <tbody>@foreach (var r in Model) { <tr><td>@r.Title</td><td>@r.OwnerName</td><td>@r.Type.ToGeorgian()</td><td>@r.UpdatedAt.ToString("dd.MM.yyyy HH:mm")</td><td class="text-end"><a class="btn btn-sm btn-primary" asp-controller="Resources" asp-action="Details" asp-route-id="@r.Id">განხილვა</a></td></tr> }</tbody>
+  </table>
+}
